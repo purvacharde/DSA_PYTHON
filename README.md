@@ -35,6 +35,7 @@ This repository contains my Python practice programs for improving problem-solvi
 
 ## Function Problems
  1. Write a Function to check the no is strong or not
+ 2. Matrix Addition
 
 
 
@@ -46,6 +47,8 @@ This repository contains my Python practice programs for improving problem-solvi
 
 ## Conditional Statement
 1. Write a Python program to check whether a given date is valid.
+
+
 
 
 
