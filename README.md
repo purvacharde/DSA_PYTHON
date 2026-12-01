@@ -4,6 +4,18 @@
 
 This repository contains my Python practice programs for improving problem-solving skills and preparing for technical interviews.
 
+
+## Conditional Statement
+1. Write a Python program to check whether a given date is valid.
+
+
+
+## Function Problems
+ 1. Write a Function to check the no is strong or not
+ 2. Matrix Addition
+
+
+
 ## List Problems
 1. Find the Second Largest Number in a List
 2. Find the Missing Number in a List
@@ -12,6 +24,13 @@ This repository contains my Python practice programs for improving problem-solvi
 5. Find the Second smallest Number in a List
 6. Find pairs in list whose sum = target value.
 7.  Rotate list by K positions.
+
+
+
+## Loop Problems
+1. ATM system (loop until user exits).
+
+
 
 ## Number Problems
 1. Check Whether a Number Is an Armstrong Number
@@ -28,15 +47,53 @@ This repository contains my Python practice programs for improving problem-solvi
 
 
 
-## String Problems
-1. Find the Frequency of Each Character in a String
+## Pattern Problem
 
+1. Right angle trangle
 
+'''
+* 
+* * 
+* * * 
+* * * * 
+'''
 
-## Function Problems
- 1. Write a Function to check the no is strong or not
- 2. Matrix Addition
+2. right angle trangle
 
+'''
+        * 
+      * * 
+    * * * 
+  * * * * 
+* * * * * 
+'''
+
+3
+'''
+* * * * * 
+  * * * * 
+    * * * 
+      * * 
+        *
+'''
+
+4. Pyramid
+'''
+    * 
+   * * 
+  * * * 
+ * * * * 
+* * * * *
+'''
+
+5
+'''
+        * 
+      * * * 
+    * * * * * 
+  * * * * * * * 
+* * * * * * * * *
+'''
 
 
 ## Recursion Problems
@@ -45,15 +102,10 @@ This repository contains my Python practice programs for improving problem-solvi
 
 
 
-## Conditional Statement
-1. Write a Python program to check whether a given date is valid.
 
 
-
-
-
-## Loop Problems
-1. ATM system (loop until user exits).
+## String Problems
+1. Find the Frequency of Each Character in a String
 
 
 
